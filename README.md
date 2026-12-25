@@ -6,7 +6,7 @@ I spend most of my time working with machine learning models, predictive analyti
 
 ### Data Science & Tech Stack
 
-- **Languages:** Python, SQL, C#, Kotlin, TypeScript, HTML/CSS
+- **Languages:** Python, SQL, C#, Kotlin, HTML/CSS
 - **Data Science & ML:** scikit-learn, pandas, joblib, Weka, Google Colab
 - **Frameworks & Platforms:** Flask, .NET, Jetpack Compose
 - **Tools & Workflow:** Cursor, Visual Studio, Antigravity, Android Studio, Git/GitHub, Notion, Todoist
